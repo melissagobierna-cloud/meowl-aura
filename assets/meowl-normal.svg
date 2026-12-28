@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="auraN" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8be9fd" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#bd93f9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#bd93f9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyN" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8f8ff"/>
+      <stop offset="100%" stop-color="#cbb4ff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="92" fill="url(#auraN)"/>
+  <!-- Owl-Cat Ears -->
+  <polygon points="48,72 62,24 88,58" fill="#d9c6ff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="152,72 138,24 112,58" fill="#d9c6ff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="58,64 66,36 80,56" fill="#ff9ad5"/>
+  <polygon points="142,64 134,36 120,56" fill="#ff9ad5"/>
+  <!-- Fluffy Body -->
+  <ellipse cx="100" cy="112" rx="58" ry="60" fill="url(#bodyN)" stroke="#ffffff" stroke-width="4"/>
+  <!-- Wings -->
+  <ellipse cx="44" cy="122" rx="14" ry="26" transform="rotate(-18 44 122)" fill="#b99dff" stroke="#ffffff" stroke-width="3"/>
+  <ellipse cx="156" cy="122" rx="14" ry="26" transform="rotate(18 156 122)" fill="#b99dff" stroke="#ffffff" stroke-width="3"/>
+  <!-- Belly -->
+  <ellipse cx="100" cy="134" rx="34" ry="28" fill="#ffffff" opacity="0.85"/>
+  <!-- Big Owl Eyes -->
+  <circle cx="76" cy="92" r="19" fill="#1a1033" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="124" cy="92" r="19" fill="#1a1033" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="76" cy="92" r="12" fill="#5ce1e6"/>
+  <circle cx="124" cy="92" r="12" fill="#5ce1e6"/>
+  <circle cx="76" cy="92" r="6" fill="#0b0618"/>
+  <circle cx="124" cy="92" r="6" fill="#0b0618"/>
+  <circle cx="71" cy="86" r="4" fill="#ffffff"/>
+  <circle cx="119" cy="86" r="4" fill="#ffffff"/>
+  <!-- Beak + Cat Whiskers -->
+  <polygon points="94,104 106,104 100,113" fill="#ffb86c"/>
+  <path d="M52,102 L34,98 M52,110 L33,112 M148,102 L166,98 M148,110 L167,112" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="58" cy="108" rx="8" ry="4.5" fill="#ff79c6" opacity="0.65"/>
+  <ellipse cx="142" cy="108" rx="8" ry="4.5" fill="#ff79c6" opacity="0.65"/>
+</svg>
