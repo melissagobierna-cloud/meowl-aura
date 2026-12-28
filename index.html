@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>MeowlAura • Salto 26 → 27</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Escenario espacial infinito 60 FPS -->
+  <canvas id="sky-canvas"></canvas>
+
+  <!-- HUD Vertical optimizado para IG Stories / TikTok -->
+  <div class="hud-shell">
+    <!-- Top: Contador Universal + Online + Progreso 6 -> 7 -->
+    <header class="hud-top">
+      <div class="top-row">
+        <div class="online-pill">
+          <span class="pulse-dot"></span>
+          <span id="online-count">1,248 en el cielo ahora</span>
+        </div>
+        <div class="top-actions">
+          <span id="sync-badge" class="sync-badge" title="Modo local/sincronizando">Sincronizando...</span>
+          <button id="skins-btn" class="icon-btn" title="Cielos y Skins">🌌</button>
+          <button id="mute-btn" class="icon-btn" title="Sonido">🔊</button>
+        </div>
+      </div>
+
+      <div class="global-hero">
+        <span class="hero-kicker">MEOWLS EN EL CIELO 26→27</span>
+        <div id="global-count" class="hero-number">26,420</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-label">6 → 7 • 420/1000 al próx. evento</span>
+          <span id="ny-countdown">26 → 27</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="active-event-banner" class="event-banner"></div>
+    </header>
+
+    <!-- Ticker de eventos raros (sin texto libre de usuarios) -->
+    <aside id="event-ticker" class="event-ticker" aria-live="polite"></aside>
+
+    <!-- Banner de visitante por link (?u=apodo) -->
+    <div id="visitor-banner" class="visitor-banner">
+      <span id="visitor-text">Visitando un cielo amigo</span>
+      <button id="visitor-claim-btn" class="visitor-cta">¡Creá tu MeowlAura!</button>
+    </div>
+
+    <!-- Bottom: Panel Personal + Botón Gigante FARMEAR AURA (+67) -->
+    <footer class="hud-bottom">
+      <section class="personal-panel">
+        <div class="stat-grid">
+          <div class="stat-box">
+            <span class="stat-label">Tus Meowls</span>
+            <strong id="personal-count">0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Aura / Racha</span>
+            <strong>
+              <span id="aura-level">Nv.1</span> · <span id="streak-count">1d</span>
+              <span id="shield-badge" class="shield-badge" title="Escudo 67 activo">🛡️67</span>
+            </strong>
+            <small id="streak-timer" class="stat-sub">23:59:59</small>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Ráfagas</span>
+            <strong id="shots-count">25</strong>
+            <span id="multiplier-badge" class="mult-badge">x1</span>
+          </div>
+        </div>
+
+        <div class="aura-meter">
+          <div id="aura-farming-text" class="aura-meter-text">AURA FARMING: +0% PROB. DE DROP &amp; DISPAROS</div>
+          <div class="aura-meter-track">
+            <div id="aura-farming-bar" class="aura-meter-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <button id="farm-btn" class="farm-btn">
+        <span class="farm-btn-glow"></span>
+        <span class="farm-btn-main">FARMEAR AURA (+67)</span>
+      </button>
+
+      <div class="viral-row">
+        <button id="create-sky-btn" class="secondary-btn">🔗 Crear mi Cielo / Copiar Link</button>
+        <button id="share-btn" class="secondary-btn accent">📸 Compartir mi Aura</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Popup de Rareza (Meowl Dorado / Glitch) -->
+  <div id="rare-popup" class="rare-popup">
+    <strong id="rare-title">✨ MEOWL DORADO x67</strong>
+    <span id="rare-sub">Me tocó el Meowl Dorado farmeando aura — 1 en 67</span>
+  </div>
+
+  <!-- Modal: Crear mi Cielo / Copiar Link -->
+  <div id="sky-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal>✕</button>
+      <h2>Tu Cielo MeowlAura</h2>
+      <p class="modal-desc">Elegí tu apodo corto. Cada amigo que entre suma +1 Meowl, recarga tu racha y activa <strong>Boost x6.7</strong>.</p>
+      <label class="field-label" for="slug-input">Apodo del link</label>
+      <input id="slug-input" class="text-input" type="text" maxlength="20" placeholder="ej. meowl-6742" />
+      <div id="link-preview" class="link-preview"></div>
+      <p id="invite-stats" class="invite-stats"></p>
+      <button id="save-copy-sky-btn" class="primary-modal-btn">Guardar y Copiar Link</button>
+    </div>
+  </div>
+
+  <!-- Modal: Placa de Captura Final (Screenshot vertical) -->
+  <div id="share-modal" class="modal-backdrop">
+    <div class="modal-card share-card">
+      <button class="modal-close" data-close-modal>✕</button>
+      <div class="share-stamp" id="share-badge">SOBREVIVÍ AL 26 → 27</div>
+      <h2>MI AURA 2027</h2>
+      <div class="share-stats">
+        <div><span>Total Meowls</span><strong id="share-total">0</strong></div>
+        <div><span>Aura Farming</span><strong id="share-aura">Nv.1</strong></div>
+        <div><span>Rareza Máxima</span><strong id="share-rarity">Clásico</strong></div>
+        <div><span>Racha</span><strong id="share-streak">1 día</strong></div>
+      </div>
+      <p class="share-tip">Sacá captura vertical para tus Stories / TikTok ✨</p>
+    </div>
+  </div>
+
+  <!-- Modal: Skins de Cielo -->
+  <div id="skins-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal>✕</button>
+      <h2>Cielos Desbloqueables</h2>
+      <p class="modal-desc">Invitá amigos con tu link para desbloquear nuevos cielos reactivos.</p>
+      <div id="skins-list" class="skins-list"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
