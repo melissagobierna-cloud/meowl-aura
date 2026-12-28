@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="aura27" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6ec7" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7873f5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body27" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#e0c3fc"/>
+      <stop offset="100%" stop-color="#8ec5fc"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="url(#aura27)"/>
+  <!-- Party Ears -->
+  <polygon points="48,72 62,24 88,58" fill="#a18cd1" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="152,72 138,24 112,58" fill="#a18cd1" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Body -->
+  <ellipse cx="100" cy="114" rx="58" ry="59" fill="url(#body27)" stroke="#ffffff" stroke-width="4"/>
+  <ellipse cx="44" cy="124" rx="14" ry="26" transform="rotate(-18 44 124)" fill="#8ec5fc" stroke="#ffffff" stroke-width="3"/>
+  <ellipse cx="156" cy="124" rx="14" ry="26" transform="rotate(18 156 124)" fill="#8ec5fc" stroke="#ffffff" stroke-width="3"/>
+  <ellipse cx="100" cy="138" rx="34" ry="25" fill="#ffffff" opacity="0.9"/>
+  <!-- Neon 2027 New Year Glasses -->
+  <rect x="46" y="74" width="46" height="32" rx="10" fill="#12092b" stroke="#00f5d4" stroke-width="4"/>
+  <rect x="108" y="74" width="46" height="32" rx="10" fill="#12092b" stroke="#ff5ec4" stroke-width="4"/>
+  <line x1="92" y1="88" x2="108" y2="88" stroke="#ffe600" stroke-width="5"/>
+  <text x="69" y="96" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="18" fill="#00f5d4">20</text>
+  <text x="131" y="96" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="18" fill="#ff5ec4">27</text>
+  <!-- Beak + 6->7 Badge -->
+  <polygon points="94,108 106,108 100,117" fill="#ffe600"/>
+  <text x="100" y="146" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="18" fill="#6b21a8">6 → 7</text>
+</svg>
